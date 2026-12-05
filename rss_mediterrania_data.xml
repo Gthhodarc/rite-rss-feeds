@@ -4,14 +4,14 @@
     <title>Reporte Edificio Mediterrània</title>
     <link>https://github.com</link>
     <description>Feed RSS automatizado para: Mediterrània</description>
-    <lastBuildDate>Sat, 05 Dec 2026 15:41:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:41:31 GMT</lastBuildDate>
     <item>
       <title>P1 Cantina</title>
       <description><![CDATA[🌡️ Temp: 21.59°C
 💧 Hum: 48.58%
 💨 CO2: 0 ppm]]></description>
-      <guid isPermaLink="false">2026-12-05T15:41:27.417Z</guid>
-      <pubDate>Sat, 05 Dec 2026 15:41:30 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-05T16:41:28.282Z</guid>
+      <pubDate>Sat, 05 Dec 2026 16:41:31 GMT</pubDate>
       <zone>P1 Cantina</zone>
       <temperature>21.59</temperature>
       <humidity>48.58</humidity>
@@ -22,8 +22,8 @@
       <description><![CDATA[🌡️ Temp: 22.76°C
 💧 Hum: 46.88%
 💨 CO2: 489.66 ppm]]></description>
-      <guid isPermaLink="false">2026-12-05T15:41:27.417Z</guid>
-      <pubDate>Sat, 05 Dec 2026 15:41:30 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-05T16:41:28.287Z</guid>
+      <pubDate>Sat, 05 Dec 2026 16:41:31 GMT</pubDate>
       <zone>P2 Corner</zone>
       <temperature>22.76</temperature>
       <humidity>46.88</humidity>
@@ -34,8 +34,8 @@
       <description><![CDATA[🌡️ Temp: 22.39°C
 💧 Hum: 46.51%
 💨 CO2: 777.36 ppm]]></description>
-      <guid isPermaLink="false">2026-12-05T15:41:27.417Z</guid>
-      <pubDate>Sat, 05 Dec 2026 15:41:30 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-05T16:41:28.287Z</guid>
+      <pubDate>Sat, 05 Dec 2026 16:41:31 GMT</pubDate>
       <zone>P3 Ascensor</zone>
       <temperature>22.39</temperature>
       <humidity>46.51</humidity>
@@ -46,8 +46,8 @@
       <description><![CDATA[🌡️ Temp: 23.06°C
 💧 Hum: 43.81%
 💨 CO2: 1804.91 ppm]]></description>
-      <guid isPermaLink="false">2026-12-05T15:41:27.417Z</guid>
-      <pubDate>Sat, 05 Dec 2026 15:41:30 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-05T16:41:28.287Z</guid>
+      <pubDate>Sat, 05 Dec 2026 16:41:31 GMT</pubDate>
       <zone>P4 Ascensores</zone>
       <temperature>23.06</temperature>
       <humidity>43.81</humidity>
