@@ -4,54 +4,54 @@
     <title>Reporte Edificio Mediterrània</title>
     <link>https://github.com</link>
     <description>Feed RSS automatizado para: Mediterrània</description>
-    <lastBuildDate>Tue, 08 Dec 2026 19:41:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:41:35 GMT</lastBuildDate>
     <item>
       <title>P1 Cantina</title>
-      <description><![CDATA[🌡️ Temp: 20.84°C
+      <description><![CDATA[🌡️ Temp: 20.78°C
 💧 Hum: 43.72%
 💨 CO2: 0 ppm]]></description>
-      <guid isPermaLink="false">2026-12-08T19:41:30.679Z</guid>
-      <pubDate>Tue, 08 Dec 2026 19:41:34 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-08T20:41:31.708Z</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:35 GMT</pubDate>
       <zone>P1 Cantina</zone>
-      <temperature>20.84</temperature>
+      <temperature>20.78</temperature>
       <humidity>43.72</humidity>
       <co2>0</co2>
     </item>
     <item>
       <title>P2 Corner</title>
       <description><![CDATA[🌡️ Temp: 22.16°C
-💧 Hum: 42.91%
-💨 CO2: 493.27 ppm]]></description>
-      <guid isPermaLink="false">2026-12-08T19:41:30.680Z</guid>
-      <pubDate>Tue, 08 Dec 2026 19:41:34 GMT</pubDate>
+💧 Hum: 42.54%
+💨 CO2: 493.06 ppm]]></description>
+      <guid isPermaLink="false">2026-12-08T20:41:31.708Z</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:35 GMT</pubDate>
       <zone>P2 Corner</zone>
       <temperature>22.16</temperature>
-      <humidity>42.91</humidity>
-      <co2>493.27</co2>
+      <humidity>42.54</humidity>
+      <co2>493.06</co2>
     </item>
     <item>
       <title>P3 Ascensor</title>
       <description><![CDATA[🌡️ Temp: 21.69°C
-💧 Hum: 43.53%
-💨 CO2: 782.01 ppm]]></description>
-      <guid isPermaLink="false">2026-12-08T19:41:30.680Z</guid>
-      <pubDate>Tue, 08 Dec 2026 19:41:34 GMT</pubDate>
+💧 Hum: 43.23%
+💨 CO2: 782.1 ppm]]></description>
+      <guid isPermaLink="false">2026-12-08T20:41:31.708Z</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:35 GMT</pubDate>
       <zone>P3 Ascensor</zone>
       <temperature>21.69</temperature>
-      <humidity>43.53</humidity>
-      <co2>782.01</co2>
+      <humidity>43.23</humidity>
+      <co2>782.1</co2>
     </item>
     <item>
       <title>P4 Ascensores</title>
       <description><![CDATA[🌡️ Temp: 22.83°C
 💧 Hum: 41.28%
-💨 CO2: 1805.85 ppm]]></description>
-      <guid isPermaLink="false">2026-12-08T19:41:30.680Z</guid>
-      <pubDate>Tue, 08 Dec 2026 19:41:34 GMT</pubDate>
+💨 CO2: 1806.17 ppm]]></description>
+      <guid isPermaLink="false">2026-12-08T20:41:31.708Z</guid>
+      <pubDate>Tue, 08 Dec 2026 20:41:35 GMT</pubDate>
       <zone>P4 Ascensores</zone>
       <temperature>22.83</temperature>
       <humidity>41.28</humidity>
-      <co2>1805.85</co2>
+      <co2>1806.17</co2>
     </item>
   </channel>
 </rss>
