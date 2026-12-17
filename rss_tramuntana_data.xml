@@ -4,18 +4,18 @@
     <title>Reporte Edificio Tramuntana</title>
     <link>https://github.com</link>
     <description>Feed RSS automatizado para: Tramuntana</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:41:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:41:37 GMT</lastBuildDate>
     <item>
       <title>P1 Recepción</title>
       <description><![CDATA[🌡️ Temp: 23.18°C
-💧 Hum: 41.46%
-💨 CO2: 571.8 ppm]]></description>
-      <guid isPermaLink="false">2026-12-17T12:41:28.812Z</guid>
-      <pubDate>Thu, 17 Dec 2026 12:41:35 GMT</pubDate>
+💧 Hum: 43.64%
+💨 CO2: 581.82 ppm]]></description>
+      <guid isPermaLink="false">2026-12-17T13:41:30.998Z</guid>
+      <pubDate>Thu, 17 Dec 2026 13:41:37 GMT</pubDate>
       <zone>P1 Recepción</zone>
       <temperature>23.18</temperature>
-      <humidity>41.46</humidity>
-      <co2>571.8</co2>
+      <humidity>43.64</humidity>
+      <co2>581.82</co2>
     </item>
   </channel>
 </rss>
