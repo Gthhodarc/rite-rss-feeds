@@ -4,14 +4,14 @@
     <title>Reporte Edificio Mediterrània</title>
     <link>https://github.com</link>
     <description>Feed RSS automatizado para: Mediterrània</description>
-    <lastBuildDate>Sun, 20 Dec 2026 12:41:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:41:31 GMT</lastBuildDate>
     <item>
       <title>P1 Cantina</title>
       <description><![CDATA[🌡️ Temp: 21.36°C
 💧 Hum: 43.76%
 💨 CO2: 0 ppm]]></description>
-      <guid isPermaLink="false">2026-12-20T12:41:26.720Z</guid>
-      <pubDate>Sun, 20 Dec 2026 12:41:29 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-20T13:41:28.494Z</guid>
+      <pubDate>Sun, 20 Dec 2026 13:41:31 GMT</pubDate>
       <zone>P1 Cantina</zone>
       <temperature>21.36</temperature>
       <humidity>43.76</humidity>
@@ -20,22 +20,22 @@
     <item>
       <title>P2 Corner</title>
       <description><![CDATA[🌡️ Temp: 22.46°C
-💧 Hum: 41.26%
-💨 CO2: 567.85 ppm]]></description>
-      <guid isPermaLink="false">2026-12-20T12:41:26.721Z</guid>
-      <pubDate>Sun, 20 Dec 2026 12:41:29 GMT</pubDate>
+💧 Hum: 42.33%
+💨 CO2: 537.59 ppm]]></description>
+      <guid isPermaLink="false">2026-12-20T13:41:28.494Z</guid>
+      <pubDate>Sun, 20 Dec 2026 13:41:31 GMT</pubDate>
       <zone>P2 Corner</zone>
       <temperature>22.46</temperature>
-      <humidity>41.26</humidity>
-      <co2>567.85</co2>
+      <humidity>42.33</humidity>
+      <co2>537.59</co2>
     </item>
     <item>
       <title>P3 Ascensor</title>
       <description><![CDATA[🌡️ Temp: 22.18°C
 💧 Hum: 40.77%
 💨 CO2: 773.74 ppm]]></description>
-      <guid isPermaLink="false">2026-12-20T12:41:26.721Z</guid>
-      <pubDate>Sun, 20 Dec 2026 12:41:29 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-20T13:41:28.494Z</guid>
+      <pubDate>Sun, 20 Dec 2026 13:41:31 GMT</pubDate>
       <zone>P3 Ascensor</zone>
       <temperature>22.18</temperature>
       <humidity>40.77</humidity>
@@ -46,8 +46,8 @@
       <description><![CDATA[🌡️ Temp: 22.37°C
 💧 Hum: 38.07%
 💨 CO2: 1790.28 ppm]]></description>
-      <guid isPermaLink="false">2026-12-20T12:41:26.722Z</guid>
-      <pubDate>Sun, 20 Dec 2026 12:41:29 GMT</pubDate>
+      <guid isPermaLink="false">2026-12-20T13:41:28.494Z</guid>
+      <pubDate>Sun, 20 Dec 2026 13:41:31 GMT</pubDate>
       <zone>P4 Ascensores</zone>
       <temperature>22.37</temperature>
       <humidity>38.07</humidity>
