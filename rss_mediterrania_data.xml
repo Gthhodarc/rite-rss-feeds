@@ -4,54 +4,54 @@
     <title>Reporte Edificio Mediterrània</title>
     <link>https://github.com</link>
     <description>Feed RSS automatizado para: Mediterrània</description>
-    <lastBuildDate>Sat, 02 Jan 2027 08:41:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:41:27 GMT</lastBuildDate>
     <item>
       <title>P1 Cantina</title>
-      <description><![CDATA[🌡️ Temp: 21.62°C
-💧 Hum: 36.7%
+      <description><![CDATA[🌡️ Temp: 21.63°C
+💧 Hum: 37.36%
 💨 CO2: 0 ppm]]></description>
-      <guid isPermaLink="false">2027-01-02T08:41:27.558Z</guid>
-      <pubDate>Sat, 02 Jan 2027 08:41:30 GMT</pubDate>
+      <guid isPermaLink="false">2027-01-02T09:41:24.976Z</guid>
+      <pubDate>Sat, 02 Jan 2027 09:41:27 GMT</pubDate>
       <zone>P1 Cantina</zone>
-      <temperature>21.62</temperature>
-      <humidity>36.7</humidity>
+      <temperature>21.63</temperature>
+      <humidity>37.36</humidity>
       <co2>0</co2>
     </item>
     <item>
       <title>P2 Corner</title>
-      <description><![CDATA[🌡️ Temp: 21.97°C
-💧 Hum: 39.74%
-💨 CO2: 464.91 ppm]]></description>
-      <guid isPermaLink="false">2027-01-02T08:41:27.559Z</guid>
-      <pubDate>Sat, 02 Jan 2027 08:41:30 GMT</pubDate>
+      <description><![CDATA[🌡️ Temp: 22.14°C
+💧 Hum: 40.02%
+💨 CO2: 464.94 ppm]]></description>
+      <guid isPermaLink="false">2027-01-02T09:41:24.976Z</guid>
+      <pubDate>Sat, 02 Jan 2027 09:41:27 GMT</pubDate>
       <zone>P2 Corner</zone>
-      <temperature>21.97</temperature>
-      <humidity>39.74</humidity>
-      <co2>464.91</co2>
+      <temperature>22.14</temperature>
+      <humidity>40.02</humidity>
+      <co2>464.94</co2>
     </item>
     <item>
       <title>P3 Ascensor</title>
-      <description><![CDATA[🌡️ Temp: 21.92°C
-💧 Hum: 37.53%
-💨 CO2: 782.91 ppm]]></description>
-      <guid isPermaLink="false">2027-01-02T08:41:27.559Z</guid>
-      <pubDate>Sat, 02 Jan 2027 08:41:30 GMT</pubDate>
+      <description><![CDATA[🌡️ Temp: 21.87°C
+💧 Hum: 38.65%
+💨 CO2: 778.57 ppm]]></description>
+      <guid isPermaLink="false">2027-01-02T09:41:24.977Z</guid>
+      <pubDate>Sat, 02 Jan 2027 09:41:27 GMT</pubDate>
       <zone>P3 Ascensor</zone>
-      <temperature>21.92</temperature>
-      <humidity>37.53</humidity>
-      <co2>782.91</co2>
+      <temperature>21.87</temperature>
+      <humidity>38.65</humidity>
+      <co2>778.57</co2>
     </item>
     <item>
       <title>P4 Ascensores</title>
-      <description><![CDATA[🌡️ Temp: 22.58°C
-💧 Hum: 35.81%
-💨 CO2: 1788.52 ppm]]></description>
-      <guid isPermaLink="false">2027-01-02T08:41:27.559Z</guid>
-      <pubDate>Sat, 02 Jan 2027 08:41:30 GMT</pubDate>
+      <description><![CDATA[🌡️ Temp: 22.6°C
+💧 Hum: 36.92%
+💨 CO2: 1790.69 ppm]]></description>
+      <guid isPermaLink="false">2027-01-02T09:41:24.977Z</guid>
+      <pubDate>Sat, 02 Jan 2027 09:41:27 GMT</pubDate>
       <zone>P4 Ascensores</zone>
-      <temperature>22.58</temperature>
-      <humidity>35.81</humidity>
-      <co2>1788.52</co2>
+      <temperature>22.6</temperature>
+      <humidity>36.92</humidity>
+      <co2>1790.69</co2>
     </item>
   </channel>
 </rss>
